@@ -3,10 +3,10 @@ import { MapPin } from 'lucide-react';
 import { WidgetProps, SalesData } from '../../types';
 
 const MOCK_SALES: SalesData[] = [
-  { name: 'Selin Y.', location: 'İstanbul', item: 'Kasap Sucuk 450 Gr', timeAgo: '2dk önce', avatarUrl: 'components/widgets/wood-meat.png' },
-  { name: 'Mert K.', location: 'Ankara', item: 'Kestane Balı', timeAgo: '5dk önce', avatarUrl: 'components/widgets/wood-honey.png' },
-  { name: 'Elif R.', location: 'İzmir', item: 'Toz Tatı Biber 250 Gr', timeAgo: '12dk önce', avatarUrl: 'components/widgets/wood-spice.png' },
-  { name: 'Can T.', location: 'Antalya', item: 'Salamura İnek Köy Peyniri', timeAgo: '1dk önce', avatarUrl: 'components/widgets/wood-cheese.png' },
+  { name: 'Selin Y.', location: 'İstanbul', item: 'Kasap Sucuk 450 Gr', timeAgo: '2dk önce', avatarUrl: '/widgets/wood-meat.png' },
+  { name: 'Mert K.', location: 'Ankara', item: 'Kestane Balı', timeAgo: '5dk önce', avatarUrl: '/widgets/wood-honey.png' },
+  { name: 'Elif R.', location: 'İzmir', item: 'Toz Tatı Biber 250 Gr', timeAgo: '12dk önce', avatarUrl: '/widgets/wood-spice.png' },
+  { name: 'Can T.', location: 'Antalya', item: 'Salamura İnek Köy Peyniri', timeAgo: '1dk önce', avatarUrl: '/widgets/wood-cheese.png' },
 ];
 
 const RecentPurchaseWidget: React.FC<WidgetProps> = ({ className }) => {

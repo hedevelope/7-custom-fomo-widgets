@@ -5,27 +5,27 @@ const CARDS = [
   {
     id: 1,
     type: 'stock',
-    icon: <img src="components/widgets/wood-cheese.png" alt="" className="w-12 h-12" />,
+    icon: <img src="/widgets/wood-spice.png" alt="" className="w-12 h-12" />,
     color: 'teal',
-    title: 'Stok Alarmı',
+    title: 'STOK ALARMI',
     badge: 'Son 3',
-    text: '"Kars Taze Kaşar Peyniri" tükenmek üzere'
+    text: '"Doğal Fermente Sucuk" tükenmek üzere'
   },
   {
     id: 2,
     type: 'cart',
-    icon: <img src="components/widgets/wood-spice.png" alt="" className="w-12 h-12" />,
+    icon: <img src="/widgets/wood-honey.png" alt="" className="w-12 h-12" />,
     color: '',
-    title: 'Sepet Hareketleri',
+    title: 'SEPET HAREKETLERİ',
     badge: null,
     text: '12 kişi şu an sepetine ekledi'
   },
   {
     id: 3,
     type: 'fav',
-    icon: <img src="components/widgets/wood-meat.png" alt="" className="w-12 h-12" />,
+    icon: <img src="/widgets/wood-meat.png" alt="" className="w-12 h-12" />,
     color: '',
-    title: 'Günün Favorisi',
+    title: 'GÜNÜN FAVORİSİ',
     badge: null,
     text: 'Bugün 45 kişi favoriledi'
   }
